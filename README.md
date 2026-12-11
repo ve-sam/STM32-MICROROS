@@ -258,16 +258,5 @@ and CubeMX pin configuration before building or wiring.
 -   `STM32G070KBTX_FLASH.ld`, `STM32G070xx_FLASH.ld` --- linker scripts
 -   `microROS_STM32 Debug.launch` --- debug launch configuration
 
-## micro-ROS next steps
 
-To document the system as operational, add and verify the micro-ROS
-client source and required library, implement and test the serial
-transport, confirm the matching Agent serial device and baud rate on the
-Jetson, and demonstrate a ROS 2 topic or service exchange with the STM32
-client.
 
-## License
-
-Add a license file before distributing this repository. Retain the
-applicable STMicroelectronics and third-party notices for vendor or
-micro-ROS code included in the project.
